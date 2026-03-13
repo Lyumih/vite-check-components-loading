@@ -1,0 +1,61 @@
+{
+  "version": "vite8",
+  "viteVersion": "8.0.0",
+  "measuredAt": "2025-03-13",
+  "environment": {
+    "nodeVersion": "v22.14.0",
+    "os": "darwin",
+    "notes": "Nx 22.5.4, конфиги vite.config.cjs (ESM-совместимость). Cold start при занятых портах 4200/4201 (сервер на 4202)."
+  },
+  "build": {
+    "production": {
+      "totalWallTimeSec": 16,
+      "totalWallTimeFormatted": "0:16",
+      "largeProject": {
+        "modulesTransformed": 4600,
+        "viteBuildTimeSec": 7.04,
+        "dtsTimeSec": 4.798,
+        "outputChunks": ["index.mjs 352.18 kB (gzip: 33.98 kB)", "index.js 241.66 kB (gzip: 32.56 kB)"]
+      },
+      "realProject": {
+        "modulesTransformed": 4614,
+        "viteBuildTimeSec": 0.723,
+        "outputFiles": [
+          "index.html 0.47 kB",
+          "assets/index-*.css 0.00 kB",
+          "assets/index-*.js 382.89 kB (gzip: 79.43 kB)"
+        ]
+      },
+      "distSize": {
+        "real": "400K",
+        "large": "20M",
+        "note": "large включает артефакты библиотеки (в т.ч. .d.ts и т.п.)"
+      }
+    }
+  },
+  "devServer": {
+    "coldStartMs": 675,
+    "coldStartSec": 0.68,
+    "note": "Время от старта процесса до появления в выводе строки 'Local: http://...'"
+  },
+  "network": {
+    "requestsCount": 4659,
+    "breakdown": {
+      "initialRequests": 16,
+      "descriptionInitial": "/, @vite/client, src/styles.scss, src/main.tsx, @react-refresh, env.mjs, react.js, react-dom_client.js, src/app/app.tsx, react_jsx-dev-runtime.js, ws://, react-*.js, react-dom-*.js, large/src/index.ts, large/src/lib/large.tsx, large/src/lib/mock/index.tsx (до первого мок-файла)"
+    },
+    "mockFiles": {
+      "count": 4639,
+      "range": "Mock00000.tsx — Mock04638.tsx (нумерация 0–4638 включительно). Ключевые точки: Mock01000, Mock02000, Mock03000, Mock04000."
+    },
+    "finalRequests": 4,
+    "descriptionFinal": "large/src/lib/MockItem.tsx, fonts.googleapis.com/css (2×), favicon.ico",
+    "transferredSizeKb": null,
+    "loadEventMs": null,
+    "ttfbMs": null
+  },
+  "hmr": {
+    "updateTimeSec": null,
+    "instructions": "Внести изменение в любой файл, засечь время до обновления в браузере (сек)."
+  }
+}

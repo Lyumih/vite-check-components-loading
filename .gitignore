@@ -28,6 +28,9 @@ node_modules
 /.sass-cache
 /connect.lock
 /coverage
+.cold-start-result
+.serve.pid
+.nx
 /libpeerconnection.log
 npm-debug.log
 yarn-error.log
